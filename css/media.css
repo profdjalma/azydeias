@@ -1,0 +1,31 @@
+/*Medias Queries*/
+
+@media (min-width:769px){
+    header{
+        .navbar{
+            .btn-mobile{
+                display: none;
+            }
+            
+            ul{
+            display: flex;
+            flex-direction: row;
+            position: static;
+            gap: 1rem;
+            width:auto;
+            padding:0;
+            }
+            
+            .btn-default{
+                display: block;
+                background-color: var(--verde);
+                
+                &:hover{
+                    background-color: transparent;
+                    color: var(--branco);
+                    border: 1px solid var(--verde);
+                }
+            }
+        }
+    }
+}

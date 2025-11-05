@@ -1,0 +1,126 @@
+/*Fonte do site*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+/*Configuração dos Navegadores*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+    font-family: "DM Sans", sans-serif;
+}
+
+/*Configuração das Cores*/
+
+:root{
+    --verde: #39f11d;
+    --azul: #575C93;
+    --branco: #ffffff;
+}
+
+/*Formataçãod do Header*/
+header{
+    background-color: var(--azul);
+    padding: 12px 4%;
+    position: sticky;
+    top:0;
+    z-index: 1;
+    
+    .navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        
+        .logo{
+            width:200px;
+        }
+        
+        
+        ul{
+            display: none;
+            background-color: var(--azul);
+            flex-direction: column;
+            gap:0.5rem;
+            width:100%;
+            position: absolute;
+            top:80px;
+            left:0;
+            
+                &.show{
+                display: flex;
+                }
+        }
+        
+        li{
+            text-align: center;
+            
+            a{
+                color: var(--verde);
+                font-size: 1.2rem;
+                font-weight: 500;
+                transition: all 0.3s ease;
+                
+                &:hover{
+                    color:var(--branco);
+                }
+            }
+        }
+        
+        .btn-default{
+            display:none;
+        }
+    }
+}
+
+/*Formatação dos botões*/
+
+.btn{
+    background-color: transparent;
+    padding: 10px 20px;
+    border:none;
+    border-radius: 8px;
+    color: var(--azul);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+}
+
+.btn-mobile{
+    font-size: 1.5rem;
+    color: var(--verde);
+}
+
+.btn-default{
+    background-color: var(--verde);
+    color: var(--branco);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+/*Formatação do Main*/
+
+#home{
+    background-image: url("../img/banner.jpg");
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap:12px;
+    min-height: calc(100vh - 150px);
+    padding-top: clamp(0px, 5vw, 32px);
+    
+    .home-title{
+        color: var(--branco);
+        font-size: clamp(3rem, 5vw, 3rem);
+        text-transform: uppercase;
+        max-width: 700px;
+        margin: 80px auto 0;
+        
+    span{
+        color:var(--verde);
+}
+
+
